@@ -1,5 +1,5 @@
 # 💫 About Me:
-hello,my name is shantanu,Passionate and detail-oriented QA Automation Tester with hands-on experience in manual testing, automation testing, and API testing. Skilled in tools like Selenium WebDriver, TestNG, Rest Assured, and Postman, with a strong understanding of the software testing life cycle (STLC) and agile methodologies. I enjoy identifying bugs, improving product quality, and building reliable automation frameworks that enhance testing efficiency. Always eager to learn new technologies and contribute to delivering high-quality software solutions.
+Hello,my name is shantanu Nitin Kekane,Passionate and detail-oriented QA Automation Tester with hands-on experience in manual testing, automation testing, and API testing. Skilled in tools like Selenium WebDriver, TestNG, Rest Assured, and Postman, with a strong understanding of the software testing life cycle (STLC) and agile methodologies. I enjoy identifying bugs, improving product quality, and building reliable automation frameworks that enhance testing efficiency. Always eager to learn new technologies and contribute to delivering high-quality software solutions.
 
 
 ## 🌐 Socials:
